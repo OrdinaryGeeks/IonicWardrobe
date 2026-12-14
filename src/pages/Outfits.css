@@ -1,0 +1,27 @@
+.outfit-calendar {
+  margin: 12px auto 0;
+  border-radius: 16px;
+  --background: var(--ion-color-step-50, #f7f7f7);
+}
+
+.day-outfits { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 12px; }
+.outfit-card { margin: 0; flex: 0 0 calc(50% - 4px); max-width: 220px; padding-top: 12px; }
+.outfit-card ion-card-content { display: flex; flex-direction: column; align-items: center; padding: 8px; }
+.outfit-card strong { color: var(--ion-text-color); }
+
+.picker-date { color: var(--ion-color-medium); margin-top: 0; }
+.outfit-picker { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; }
+.outfit-pick {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 4px;
+  border-radius: 16px;
+  border: 1px solid var(--ion-color-step-150, #ddd);
+  background: var(--ion-color-step-50, #fafafa);
+  color: var(--ion-text-color);
+  font: inherit;
+  cursor: pointer;
+}
+.outfit-pick:active { border-color: var(--ion-color-primary); }

@@ -1,0 +1,48 @@
+.mannequin {
+  position: relative;
+  margin: 0 auto;
+  --mannequin-skin: #e9d6c4;
+  --mannequin-skin-dark: #cdb39c;
+}
+
+.mannequin-body {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.mannequin-slot {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  transition: box-shadow 0.15s ease;
+}
+
+.mannequin-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* Blends white photo backgrounds into the scene. */
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.mannequin-slot.tappable { cursor: pointer; }
+.mannequin-slot.active { box-shadow: 0 0 0 2px var(--ion-color-primary) inset; }
+
+/* Positions are percentages of the 240x480 figure. */
+.slot-hat       { left: 32%; width: 36%; top: 0%;   height: 11%; z-index: 6; }
+.slot-top       { left: 20%; width: 60%; top: 16%;  height: 30%; z-index: 3; }
+.slot-outerwear { left: 14%; width: 72%; top: 15%;  height: 34%; z-index: 4; }
+.slot-dress     { left: 20%; width: 60%; top: 16%;  height: 54%; z-index: 2; }
+.slot-bottom    { left: 30%; width: 40%; top: 43%;  height: 43%; z-index: 1; }
+.slot-shoes     { left: 30%; width: 40%; top: 82%;  height: 12%; z-index: 5; }
+.slot-accessory { left: 76%; width: 24%; top: 38%;  height: 16%; z-index: 7; }
+
+@media (prefers-color-scheme: dark) {
+  .mannequin { --mannequin-skin: #8a7768; --mannequin-skin-dark: #6b5a4d; }
+  .mannequin-slot img { mix-blend-mode: normal; }
+}

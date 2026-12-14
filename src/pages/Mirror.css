@@ -1,0 +1,39 @@
+.mirror-stage {
+  padding: 20px 0 12px;
+  background:
+    radial-gradient(ellipse at 50% 92%, rgba(0, 0, 0, 0.12) 0 18%, transparent 19%),
+    linear-gradient(180deg, var(--ion-color-step-50, #f6f4fb), var(--ion-background-color));
+}
+
+.mirror-drawer {
+  border-top: 1px solid var(--ion-color-step-150, #ddd);
+  padding-top: 4px;
+}
+
+.rack {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 12px 16px 24px;
+  scroll-snap-type: x proximity;
+}
+
+.rack-empty { color: var(--ion-color-medium); margin: 8px 0; }
+
+.rack-item {
+  flex: 0 0 92px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 14px;
+  background: var(--ion-color-step-50, #f4f4f4);
+  border: 2px solid transparent;
+  color: var(--ion-text-color);
+  font: inherit;
+  cursor: pointer;
+}
+.rack-item.worn { border-color: var(--ion-color-primary); }
+.rack-item img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; }
+.rack-item span { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
